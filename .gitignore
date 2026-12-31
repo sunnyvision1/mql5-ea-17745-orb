@@ -1,0 +1,11 @@
+# OS / temp
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# MT5 terminal artifacts (若日後加入測試資料夾)
+*.ex5
+*.log
+*.set
+*.tpl
